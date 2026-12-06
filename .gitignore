@@ -1,0 +1,23 @@
+﻿# Allow-list: only source code is published. Everything else (your settings, logs,
+# downloads, builds) is ignored by default, so personal data can't be committed by accident.
+*
+!.gitignore
+!README.md
+!LICENSE
+!*.ps1
+!toolkit.ico
+!Build/
+!Build/*.ps1
+!Build/*.cs
+!Build/*.manifest
+!Build/icon-preview.png
+
+# Never publish, even if a rule above changes
+settings.json
+Logs/
+Downloads/
+*.exe
+*.log
+*.tsv
+*.jsonl
+*.csv
